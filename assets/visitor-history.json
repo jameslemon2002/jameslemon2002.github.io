@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-05",
-  "updatedAt": "2026-11-28T10:18:55.725Z",
+  "updatedAt": "2026-12-02T08:56:04.476Z",
   "cities": [
     {
       "location": "Australia (country-level)",
@@ -11,11 +11,25 @@
       "firstSavedOn": "2026-11-17"
     },
     {
+      "location": "Belgium (country-level)",
+      "country": "BE",
+      "latitude": 50.5,
+      "longitude": 4.5,
+      "firstSavedOn": "2026-12-02"
+    },
+    {
       "location": "Germany (country-level)",
       "country": "DE",
       "latitude": 51.2,
       "longitude": 10.5,
       "firstSavedOn": "2026-11-15"
+    },
+    {
+      "location": "Italy (country-level)",
+      "country": "IT",
+      "latitude": 41.9,
+      "longitude": 12.6,
+      "firstSavedOn": "2026-12-02"
     },
     {
       "location": "Japan (country-level)",
