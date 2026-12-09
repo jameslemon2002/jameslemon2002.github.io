@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-05",
-  "updatedAt": "2026-12-03T11:28:36.906Z",
+  "updatedAt": "2026-12-09T20:45:01.763Z",
   "cities": [
     {
       "location": "Australia (country-level)",
@@ -44,6 +44,13 @@
       "latitude": 34.1,
       "longitude": -118.3,
       "firstSavedOn": "2026-11-05"
+    },
+    {
+      "location": "Singapore (country-level)",
+      "country": "SG",
+      "latitude": 1.4,
+      "longitude": 103.8,
+      "firstSavedOn": "2026-12-09"
     },
     {
       "location": "South Korea (country-level)",
