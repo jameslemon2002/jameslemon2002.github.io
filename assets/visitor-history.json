@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startedOn": "2026-11-05",
-  "updatedAt": "2026-12-11T03:22:13.832Z",
+  "updatedAt": "2026-12-18T18:51:03.864Z",
   "cities": [
     {
       "location": "Australia (country-level)",
@@ -51,6 +51,13 @@
       "latitude": 1.4,
       "longitude": 103.8,
       "firstSavedOn": "2026-12-09"
+    },
+    {
+      "location": "Slovenia (country-level)",
+      "country": "SI",
+      "latitude": 46.2,
+      "longitude": 15,
+      "firstSavedOn": "2026-12-18"
     },
     {
       "location": "South Korea (country-level)",
